@@ -12,7 +12,7 @@ def stage(i,s):
 <div class="pr"><div class="pt"><b>Paste this into your coding agent</b><button type="button" data-i="{i}">Copy</button></div><p id="p{i}">{e(pr)}</p></div></section>'''
 HEAD=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Become an AI Builder in 2027</title>
 <meta name="description" content="A free roadmap of {N} things to build with AI, from your first web page to a robot arm. {R} GitHub repos and a prompt to start each one.">
-<meta property="og:title" content="A Complete Roadmap to Become an AI Builder in 2027"><meta property="og:description" content="{N} things to build, {R} GitHub repos, a prompt to start each one."><meta property="og:image" content="assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="A Complete Roadmap to Become an AI Builder in 2027"><meta property="og:description" content="{N} things to build, {R} GitHub repos, a prompt to start each one."><meta property="og:image" content="https://jugqdc-sudo.github.io/ai-builder-roadmap/assets/og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/beaver.png">'''
 CSS=FONT%'assets/archivo.woff2'+'''
 :root{--fire:#ff5a1f;--link:#b83200;--ink:#111;--line:#d9d9d9}

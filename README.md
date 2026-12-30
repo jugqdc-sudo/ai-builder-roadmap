@@ -4,6 +4,8 @@
 
 **No courses. 10 things to build, from your first web page to a robot arm.**
 
+### [Open the roadmap](https://jugqdc-sudo.github.io/ai-builder-roadmap/)
+
 <img src="assets/cover.png" width="420" alt="A Complete Roadmap to Become an AI Builder in 2027">
 
 </div>
@@ -31,7 +33,7 @@ Every stage ends with something that works. You get four checks to tick off, a f
 2. Paste the prompt into your coding agent.
 3. Tick the four checks. Then move on.
 
-Fork this repo to keep your own checkmarks. Or open `index.html` in a browser: it has copy buttons and remembers your progress.
+Fork this repo to keep your own checkmarks. Or use [the site](https://jugqdc-sudo.github.io/ai-builder-roadmap/): it has copy buttons and remembers your progress.
 
 ## What it costs
 
